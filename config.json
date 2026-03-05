@@ -1,0 +1,9 @@
+{
+  "text_file": "Steve_Jobs.txt",
+  "target_lang": "estonian",
+  "output": "screen",
+  "max_chars": 500,
+  "max_words": 100,
+  "max_sentences": 5,
+  "module": "gtrans_module"
+}
